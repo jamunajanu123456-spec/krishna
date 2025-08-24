@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Message for Gowri</title>
+  <link rel="stylesheet" href="style.css" />
+
+
+  <!-- Open Graph tags for WhatsApp preview -->
+  <meta property="og:title" content="Lord Krishna's Blessings for Gowri" />
+  <meta property="og:description" content="May Krishna's divine love and wisdom guide you always." />
+  <meta property="og:image" content="https://jamunajanu123456-spec.github.io/darling-message/images/krishna.jpg" />
+  <meta property="og:url" content="https://jamunajanu123456-spec.github.io/darling-message/" />
+  <meta property="og:type" content="website" />
+
+
+</head>
+<body>
+
+  <audio id="bg-music" src="music/flute.mp3" autoplay loop muted></audio>
+
+  <!-- Page 1 -->
+  <div id="page1" class="page">
+    <h1>Dear Gowri,</h1>
+    <p class="message">Click below to receive a special message from Lord Krishna 🙏</p>
+    <button onclick="nextPage()">Start</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="page" style="display: none;">
+    <p class="message">
+      You are a beautiful soul, full of love and strength.  
+      <br><br>
+      Lord Krishna is always with you — guiding you, protecting you, and smiling with you 🌸
+    </p>
+    <button onclick="nextPage()">Continue</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div id="page3" class="page" style="display: none;">
+    <div class="krishna-photo">
+      <img src="images/krishna.jpg" alt="Lord Krishna" />
+    </div>
+
+    <p class="message">
+      Krishna says:  
+      <br><br>
+      "Dear Gowri, always be fearless and joyful.  
+      I am proud of you. I am with you. 💙"
+    </p>
+
+    <!-- Slideshow of baby Krishna images (2 at a time) -->
+    <div class="slideshow-container">
+      <div class="slide-group active">
+        <img src="images/child1.jpg" alt="Krishna Child 1" />
+        <img src="images/child2.jpg" alt="Krishna Child 2" />
+      </div>
+      <div class="slide-group">
+        <img src="images/child3.jpg" alt="Krishna Child 3" />
+        <img src="images/child4.jpg" alt="Krishna Child 4" />
+      </div>
+    </div>
+
+    <button onclick="restart()">See Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
